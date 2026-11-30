@@ -75,8 +75,6 @@ md5sum report.txt
 
 ## 5. What I learned
 
-<!-- Feel free to rewrite this section in your own words. -->
-
 - The terminal is very exact. One extra space can break a path, and hidden files need the dot at the
   start of their name.
 - A path that starts with `/` (for example `/root/file.txt`) starts from the top of the file system.

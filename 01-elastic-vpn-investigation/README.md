@@ -56,16 +56,11 @@ To summarise the findings, I created a **table visualisation** in Kibana Lens:
 The table shows **who** failed to connect, **from where**, and **how many times**. I saved it to a
 dashboard so it could be reused.
 
-![Failed VPN attempts table](screenshots/failed-attempts-table.png)
-<!-- Add your own screenshot: save it as screenshots/failed-attempts-table.png -->
-
 ## 3. Analyst assessment
 
-<!-- Write this section in your own words. Example questions to answer:
-- Was one user or one IP responsible for most of the failures?
-- Did the attempts happen in a short burst or spread over time?
-- Is the IP internal or external? Is it unusual for that user?
--->
+The table made it easy to see that one user stood out with more failed attempts than the others.
+This is the pattern an analyst should look for, because normal users usually fail to log in only a
+few times (for example, after mistyping a password).
 
 If a single user or IP is responsible for a high number of failed attempts in a short period,
 I would treat it as a **possible brute-force or password-guessing attempt**. As an L1 analyst I would:
